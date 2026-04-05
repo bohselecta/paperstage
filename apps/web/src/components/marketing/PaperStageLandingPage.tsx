@@ -170,8 +170,8 @@ export default function PaperStageLandingPage() {
       <header className="relative mx-auto flex max-w-[1400px] items-center justify-between px-6 py-6 md:px-8 lg:px-10 lg:py-8">
         <Wordmark />
         <div className="flex items-center gap-2">
-          <Link href="/auth/sign-in" className="rounded-full px-4 py-2 text-sm text-[#6c6158] transition hover:bg-white/55 hover:text-[#2b221d]">Sign in</Link>
-          <Link href="/auth/sign-up" className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-[#2a231e] shadow-sm transition hover:translate-y-[-1px]" style={{ backgroundColor: brand.pink }}>
+          <Link href="/sign-in" className="rounded-full px-4 py-2 text-sm text-[#6c6158] transition hover:bg-white/55 hover:text-[#2b221d]">Sign in</Link>
+          <Link href="/sign-up" className="inline-flex items-center gap-2 rounded-full px-4 py-2 text-sm font-medium text-[#2a231e] shadow-sm transition hover:translate-y-[-1px]" style={{ backgroundColor: brand.pink }}>
             Start free <ArrowRight className="h-4 w-4" />
           </Link>
         </div>
@@ -193,7 +193,7 @@ export default function PaperStageLandingPage() {
             </p>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
-              <Link href="/auth/sign-up" className="inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-medium text-[#2a231e] shadow-sm transition hover:translate-y-[-1px]" style={{ backgroundColor: brand.pink }}>
+              <Link href="/sign-up" className="inline-flex items-center justify-center gap-2 rounded-full px-5 py-3.5 text-sm font-medium text-[#2a231e] shadow-sm transition hover:translate-y-[-1px]" style={{ backgroundColor: brand.pink }}>
                 Start with import <ArrowRight className="h-4 w-4" />
               </Link>
               <Link href="/arivale" className="inline-flex items-center justify-center gap-2 rounded-full border border-[#dccfbe] bg-white/68 px-5 py-3.5 text-sm font-medium text-[#51463e] transition hover:bg-white/82">

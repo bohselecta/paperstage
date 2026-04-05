@@ -24,9 +24,9 @@ export const themePresets = [
 
 export const routes = {
   home: "/",
-  signIn: "/auth/sign-in",
-  signUp: "/auth/sign-up",
-  authCallback: "/auth/callback",
+  signIn: "/sign-in",
+  signUp: "/sign-up",
+  authCallback: "/callback",
   onboardingImport: "/onboarding/import",
   workspace: "/workspace",
   workspaceDraft: (id: string) => `/workspace/drafts/${id}`,

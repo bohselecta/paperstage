@@ -62,7 +62,7 @@ export default function SignUpForm() {
 
       <p className="text-center text-sm text-[#6d6157]">
         Already have an account?{" "}
-        <Link href="/auth/sign-in" className="font-medium text-[#2b221d] hover:underline">
+        <Link href="/sign-in" className="font-medium text-[#2b221d] hover:underline">
           Sign in
         </Link>
       </p>

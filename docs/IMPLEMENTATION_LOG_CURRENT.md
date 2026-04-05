@@ -268,3 +268,41 @@
 - Production phone verification (Twilio credentials)
 - YouTube OAuth connector
 - Performance optimization (image loading, suspense)
+
+---
+
+## Founder Polish Pass
+
+**Goal:** Elevate from prototype to private-beta quality for real creators.
+
+### Files changed
+- `apps/web/src/lib/demo/seed.ts` — full demo seed data for @arivale (10 works, 2 series, 1 collection, 2 release families, rights records)
+- `apps/web/src/app/[handle]/page.tsx` — complete portal rewrite with resolveTheme(), seed data, reserved handles, mobile polish
+- `apps/web/src/app/onboarding/import/ImportPassFlow.tsx` — URL validation, YouTube detection, progress bar, source summary, better step indicator
+- `apps/web/src/app/(app)/release-desk/[id]/ReleaseDeskEditor.tsx` — context inputs, production-shaped AI output, field descriptions
+- `apps/web/src/app/(app)/layout.tsx` — Next.js Link nav, Settings link, Sign Out button
+- `apps/web/src/app/(app)/SignOutButton.tsx` — client sign-out button
+- `apps/web/src/components/marketing/PaperStageLandingPage.tsx` — fixed auth route links
+- `apps/web/src/app/(auth)/sign-in/SignInForm.tsx` — fixed cross-link
+- `apps/web/src/app/(auth)/sign-up/SignUpForm.tsx` — fixed cross-link
+- `apps/web/src/app/(auth)/callback/route.ts` — fixed error redirect
+- `apps/web/src/app/(auth)/actions/auth.ts` — fixed callback URL
+- `apps/web/src/middleware.ts` — fixed public routes, smarter portal route detection
+- `packages/config/src/index.ts` — fixed route map
+- `docs/FOUNDER_POLISH_CHANGELOG.md` — detailed changelog
+- `docs/PRIVATE_BETA_READINESS.md` — readiness assessment
+
+### Results
+- Demo portal at /arivale shows populated, themed, responsive page
+- All auth links work (critical fix: route group URLs)
+- Import Pass has URL validation, YouTube detection, progress feedback
+- Release Desk generates context-aware output, not placeholder text
+- Portal spacing tightened, mobile-first responsive
+- Landing page copy verified against locked spec
+- Reserved handles prevent route collisions
+- Sign out button in app nav
+- 24 routes compile, 0 errors
+- Spec verification passes
+
+### Blockers
+- None

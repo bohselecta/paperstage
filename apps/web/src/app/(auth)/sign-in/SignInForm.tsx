@@ -61,7 +61,7 @@ export default function SignInForm() {
 
       <p className="text-center text-sm text-[#6d6157]">
         New to Paper Stage?{" "}
-        <Link href="/auth/sign-up" className="font-medium text-[#2b221d] hover:underline">
+        <Link href="/sign-up" className="font-medium text-[#2b221d] hover:underline">
           Create an account
         </Link>
       </p>
