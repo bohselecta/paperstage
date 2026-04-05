@@ -1,0 +1,6 @@
+{
+  "name": "@playhouse/types",
+  "private": true,
+  "type": "module",
+  "main": "src/index.ts"
+}

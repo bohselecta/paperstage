@@ -1,0 +1,21 @@
+<svg width="1200" height="630" viewBox="0 0 1200 630" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="630" fill="#F4ECDD"/>
+  <circle cx="180" cy="120" r="90" fill="#FFFFFF" fill-opacity="0.45"/>
+  <circle cx="1030" cy="120" r="70" fill="#FFFFFF" fill-opacity="0.28"/>
+  <g transform="translate(90,150)">
+    <rect x="34" y="208" width="240" height="46" rx="23" fill="#FFF9F0" stroke="#D7CAB8" stroke-width="8"/>
+    <rect x="34" y="64" width="86" height="86" rx="20" transform="rotate(45 34 64)" fill="url(#pink)" stroke="#D2C6B6" stroke-width="8"/>
+    <rect x="188" y="64" width="86" height="86" rx="20" transform="rotate(45 188 64)" fill="url(#mint)" stroke="#D2C6B6" stroke-width="8"/>
+    <rect x="111" y="-8" width="92" height="92" rx="22" transform="rotate(45 111 -8)" fill="url(#peach)" stroke="#CEC2B3" stroke-width="8"/>
+    <circle cx="153" cy="136" r="34" fill="url(#yellow)" stroke="#D3C7B7" stroke-width="8"/>
+  </g>
+  <text x="430" y="250" fill="#2B221D" font-size="84" font-family="Inter, Arial, sans-serif" font-weight="700">Paper Stage</text>
+  <text x="430" y="332" fill="#6D6157" font-size="42" font-family="Inter, Arial, sans-serif" font-weight="500">Your work deserves a better home.</text>
+  <text x="430" y="392" fill="#6D6157" font-size="32" font-family="Inter, Arial, sans-serif">Create, organize, and share from one beautiful place.</text>
+  <defs>
+    <linearGradient id="pink" x1="34" y1="64" x2="120" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#FFD8EA"/><stop offset="1" stop-color="#FF8FC7"/></linearGradient>
+    <linearGradient id="mint" x1="188" y1="64" x2="274" y2="150" gradientUnits="userSpaceOnUse"><stop stop-color="#DFF8F3"/><stop offset="1" stop-color="#8DDFD1"/></linearGradient>
+    <linearGradient id="peach" x1="111" y1="-8" x2="203" y2="84" gradientUnits="userSpaceOnUse"><stop stop-color="#FFE8BF"/><stop offset="1" stop-color="#FFB55C"/></linearGradient>
+    <linearGradient id="yellow" x1="153" y1="102" x2="153" y2="170" gradientUnits="userSpaceOnUse"><stop stop-color="#FFF7BB"/><stop offset="1" stop-color="#FFE16A"/></linearGradient>
+  </defs>
+</svg>
