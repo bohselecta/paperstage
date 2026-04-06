@@ -1,0 +1,9 @@
+{
+  "name": "@playhouse/worker",
+  "private": true,
+  "scripts": {
+    "dev": "node src/index.js",
+    "build": "echo build not yet wired",
+    "test": "echo test not yet wired"
+  }
+}

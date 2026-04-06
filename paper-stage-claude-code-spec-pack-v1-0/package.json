@@ -1,0 +1,12 @@
+{
+  "name": "paper-stage-composer2-saas-spec-pack-v1-3-actual-final",
+  "private": true,
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "build": "pnpm --filter @playhouse/web build",
+    "dev": "pnpm --filter @playhouse/web dev",
+    "verify": "python3 scripts/verify_build.py",
+    "verify:spec": "python3 scripts/verify_build.py --spec-only"
+  },
+  "version": "1.3.0"
+}
