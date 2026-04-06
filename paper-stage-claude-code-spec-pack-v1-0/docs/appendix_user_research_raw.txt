@@ -1,0 +1,95 @@
+# Unmet needs of AI-assisted creators: a landscape analysis for Paper Stage
+
+**AI music and video creators represent a massive, fast-growing market with a glaring infrastructure gap: no single tool connects creation, organization, publishing, and community.** Suno alone has 100 million users generating 7 million tracks daily, yet creators rely on Chrome extensions for basic batch export and maintain Notion spreadsheets to track their own prompts. AI video creators average 3.4 tools per workflow, with every transition adding friction. The cross-platform publishing ecosystem remains fragmented across three entirely disconnected tool categories — social scheduling, music distribution, and video repurposing — while rights and provenance tracking has become legally mandatory but lacks any creator-friendly tooling. Paper Stage sits at the intersection of every one of these gaps.
+
+---
+
+## The Suno creator explosion outpaced its tooling
+
+Suno's growth is staggering: **$300 million ARR** as of February 2026, up from $200M just 90 days earlier. Two million paid subscribers. Seven million songs generated daily — more new tracks every two weeks than Spotify's entire catalog. The platform launched Suno Studio (a browser-based DAW) in September 2025 after acquiring WavTool, and V5 brought major quality improvements. Warner Music Group settled its lawsuit in November 2025, paving the way for licensed models in 2026, while Sony and UMG suits remain active.
+
+Yet Suno's internal tooling stops where creators' real work begins. The platform offers basic Workspaces (folders) but **no batch export, no prompt history visible post-generation, no metadata persistence, no version control, and zero publishing integrations**. This has spawned a cottage industry of third-party tools: Suno Tracks Exporter (Chrome extension), SunoSync (open-source desktop app), Suno Manager (Firefox/Chrome addon) — all built to fill gaps Suno itself ignores. Power users maintain external spreadsheets tracking prompts, persona IDs, and session codes because Suno doesn't surface this information after generation.
+
+The publishing pipeline is entirely manual and fraught with risk. Creators must download tracks individually, process them to remove AI spectral signatures (tools like "Undetectr" strip fingerprints in the 2-8 kHz range), master to -14 LUFS loudness, rewrite all metadata from scratch (Suno defaults contain AI-identifying patterns that trigger distributor rejections), upload to a distributor like DistroKid ($23.99/year), fill metadata again, and schedule releases 7+ days out for playlist pitching. DistroKid rejections are common — AI tool names in credits, blank metadata, or free-tier tracks uploaded commercially all trigger account-level review.
+
+The r/SunoAI subreddit (~100K members) and official Discord (~400K members) reveal consistent pain points: wasted credits on AI-ignored prompts with no refund system, credits that don't roll over month-to-month, and Spotify's algorithmic exclusion of fully AI-generated tracks from Discover Weekly and Release Radar. The community demographic spans lyric writers without musical skills, professional musicians using Suno for prototyping, content creators needing background music, and entrepreneurs building custom-song businesses.
+
+---
+
+## AI video's post-Sora fragmentation created workflow chaos
+
+OpenAI shut down Sora on March 24, 2026, after generating just **$2.1 million in lifetime revenue against estimated compute costs of $1 million per day**. The collapse followed a rapid arc: Sora 2 launched as an iOS app in September 2025, peaked at 3.33 million downloads in November, then plummeted 66% by February 2026. A $1 billion Disney licensing deal dissolved with the shutdown. OpenAI redirected resources to enterprise products ahead of a planned late-2026 IPO.
+
+The competitive landscape has fragmented across six-plus tools, each excelling at different things. **Google Veo 3.1** leads on quality (true 4K at 60fps with native audio) but costs $249.99/month for full features. **Runway Gen-4.5** offers the best character consistency across shots via reference images ($12-95/month). **Kling AI** delivers the best value with 3-minute clips at $6.99-29.99/month and 60 million creators. **Pika 2.5** is the fastest for viral social content. **Hailuo/MiniMax** provides budget-friendly cinematic output. **Seedance 2.0** (ByteDance) introduced "Identity Lock" for face consistency. Open-source **Wan 2.2** runs free on consumer GPUs.
+
+This fragmentation creates acute workflow pain. Creators now average **3.4 tools** per project (up from 1.2 previously). A typical pipeline runs: ChatGPT for scripting → Midjourney for storyboard images → a video generator for clips → a traditional NLE for editing → manual reformatting for each distribution platform. Character consistency across shots remains "the biggest pain point in AI filmmaking" — faces morph between close-ups and wide shots. Most tools produce 5-10 second clips, forcing creators to stitch 6-12 separate generations for a one-minute narrative, each potentially inconsistent.
+
+Only **LTX Studio** attempts an end-to-end pipeline (script → storyboard → generation → audio → timeline → export), but it's early-stage. No tool provides centralized asset management for the hundreds of generation iterations a single project produces, and no tool bridges generation directly to multi-platform distribution.
+
+---
+
+## Three disconnected ecosystems block the "publish everywhere" dream
+
+The cross-platform publishing landscape in 2025-2026 splits into three entirely separate categories with virtually no integration between them.
+
+**Social media scheduling** (Buffer at $5/channel/month, Hootsuite at $99+/month, Later at $25/month, SocialBee at $29/month) handles posting to Instagram, TikTok, YouTube, and others. These tools are getting better at platform-specific adaptation — auto-resizing, AI-generated captions, hashtag management — but none handles music distribution or video repurposing. Each has frustrations: Buffer breaks TikTok caption formatting, Hootsuite is prohibitively expensive for solo creators, and platform API limitations prevent features like Instagram Collab tagging.
+
+**Music distribution** (DistroKid at $23.99/year, TuneCore from $14.99/year, CD Baby one-time payments, LANDR at $23.99/year) gets tracks onto Spotify, Apple Music, Amazon Music, and YouTube Music. These services accept AI-generated music with disclosure requirements but provide zero social media integration. No distributor connects to TikTok posting, Instagram promotion, or YouTube video upload.
+
+**Video repurposing** (Repurpose.io at $35/month, OpusClip with a free tier, ShortSync) handles reformatting and cross-posting video content. Users report workflow failures requiring constant reconnection, steep learning curves, and no collaboration features.
+
+**No single tool bridges all three categories.** A creator releasing an AI-generated song cannot, from one dashboard, distribute to Spotify, post a video clip to TikTok, share on Instagram, and upload to YouTube. Each step requires a different tool, different login, different metadata format, and different scheduling interface. Newer entrants like PostOnce, ShortSync, and CreatorPost are tackling video cross-posting more natively, but the fundamental fragmentation between content types persists. HubSpot research shows content adapted per platform gets **20-35% more engagement** than identical cross-posts, yet most tools still just duplicate rather than translate.
+
+---
+
+## Creator workspace tools leave AI creators without a home
+
+The "link-in-bio" and creator portal space has matured into three tiers: simple link aggregators (Linktree with 35 million users), creator storefronts (Stan Store, Beacons with 8 million users), and mini-site builders (Carrd at $19/year). But none addresses the specific needs of AI-assisted creators.
+
+The fundamental problem is **app sprawl**. Creators stitch together 5-10 disconnected tools: Notion for project management, Squarespace or Carrd for portfolio, Linktree or Beacons for link-in-bio, Buffer or Later for social scheduling, DistroKid for music distribution, Mailchimp for email, plus analytics scattered across every platform. Each tool does one thing well but nothing connects. Notion's portfolio feature can't change colors or fonts. Linktree drives traffic to linktr.ee URLs creators don't own. Stan Store costs $29-99/month but is purely a storefront with no workspace features.
+
+No tool specifically targets AI-assisted creators. The closest attempts include Neural Frames (AI music-to-video), Kaiber Superstudio (infinite canvas with AI models), and LTX Studio (script-to-export pipeline), but these are creation tools, not workspace-plus-portfolio-plus-publishing tools. The whitespace is a **creator-native workspace** combining Notion's flexibility, Squarespace's design quality, Stan Store's monetization, and Buffer's distribution — with AI-specific features like prompt management, generation history, and provenance tracking.
+
+Creator complaints center on monetization friction (Beacons charges 9% on free plans, brands pay late 48% of the time), limited customization on free tiers, platform dependency risk (Crowdfire shut down in May 2025 after 15 years), and burnout from wearing every hat simultaneously. Only **12% of creators** make most of their income from social media, and 95% are leaning into direct-to-fan models for more control.
+
+---
+
+## Rights and provenance tracking is now legally mandatory but tooling barely exists
+
+The legal landscape has crystallized around a critical distinction: **fully AI-generated content (prompt-only) is not copyrightable, while AI-assisted content with substantial human input can be**. The U.S. Copyright Office's January 2025 Part 2 report established that prompts alone don't constitute authorship. This creates a practical tension — distributors require copyright certification, but pure AI-generated music may not qualify.
+
+Platform policies now form a patchwork of disclosure requirements. YouTube requires the "Altered or Synthetic Content" toggle and demonetizes fully automated AI content as of July 2025. TikTok mandates AI labeling and increased enforcement **340%** year-over-year, removing 51,618 synthetic media videos in late 2025. Spotify adopted the DDEX AI disclosure standard in September 2025 for standardized metadata. Apple Music introduced voluntary "Transparency Tags" in March 2026. Deezer auto-detects and labels AI music, excluding it from recommendations. **The EU AI Act's Article 50 transparency obligations take effect August 2, 2026**, requiring machine-readable AI-generation markers on all outputs.
+
+The **C2PA (Content Credentials)** standard is emerging as the primary provenance framework, with 200+ members including Microsoft, Adobe, Google, and OpenAI. It embeds cryptographically signed metadata recording origin, modifications, and AI tools used. TikTok became the first video platform to read C2PA metadata for auto-labeling in January 2025. But adoption remains opt-in, and no creator-friendly tool makes embedding these credentials easy.
+
+What creators need to track but currently have no systematic way to manage: which AI tool generated each asset, full prompt history and iterations, all human creative contributions (for copyright claims), project file revision history, rights documentation per platform, and terms-of-service compliance across multiple AI tools. Suno's own TOS shifted post-Warner settlement to state users "generally are not considered the owner of the songs," adding confusion to an already murky legal picture.
+
+---
+
+## Community thrives in pockets but discovery remains hostile and fragmented
+
+AI creator communities are vibrant within dedicated spaces but face intense stigma outside them. The r/SunoAI subreddit is described as "a rare positive and supportive pocket of the internet." Discord servers like DomoAI (1.35 million members), the official Suno Discord (400K), and tool-specific communities provide structured feedback, contests, and collaboration. r/StableDiffusion (~800K members) serves as a technical hub for open-source AI video. The AI Hub Discord (21K members) focuses on AI music and voice.
+
+But cross-pollination with mainstream creator communities triggers hostility. When an AI creator's work was cross-posted to r/edmproduction, responses included calling AI musicians "scum." An illustrator was banned from r/Art for posting work that merely *looked* AI-generated. **46% of consumers** are less likely to buy from brands posting AI content. The term "AI slop" is applied indiscriminately to both low-effort and refined AI work.
+
+Discovery on major platforms is complicated. Spotify algorithmically excludes fully AI-generated tracks from personalized recommendations while removing 75+ million spam tracks. YouTube demonetizes mass-produced AI content. Meta reduces reach of purely AI posts by up to 80%. These policies target content farms but catch legitimate creators in the crossfire. **Deezer reports that 28% of uploads are fully AI-generated but account for only 0.5% of streams** — suggesting AI music struggles for organic traction on mainstream platforms.
+
+The most promising dedicated platform is **Escape.ai** (February 2025 beta), founded by "The Matrix" VFX Oscar winner John Gaeta, targeting AI-native filmmakers and digital artists with direct fan support and creator-specific subscriptions. PixAI (11 million monthly visits) offers transparent prompt/model display. But no platform has achieved critical mass as "YouTube for AI creators." The emerging consensus: **when everyone can generate content, taste becomes the competitive edge** — and the communities that celebrate curation, craft, and human intentionality are the ones thriving.
+
+---
+
+## What Paper Stage should solve: the six critical gaps
+
+The research reveals six interconnected gaps that a creator workspace and public portal could uniquely address:
+
+**Asset library and organization.** The existence of five-plus third-party batch download tools for Suno alone proves massive unmet demand. Creators need searchable, taggable libraries for thousands of generated assets — music tracks, video clips, images — with prompt history, generation settings, and version tracking preserved automatically. No current tool provides this across modalities.
+
+**Unified publishing pipeline.** The journey from AI generation to multi-platform distribution currently requires 7+ manual steps across disconnected tools. A workspace that connects directly to music distributors (DistroKid, TuneCore), social platforms (TikTok, YouTube, Instagram), and portfolio sites — with automatic metadata formatting, aspect ratio adaptation, and platform-specific caption generation — would eliminate the most time-consuming part of an AI creator's workflow.
+
+**Provenance and rights management.** With the EU AI Act taking effect in August 2026 and every major platform adding disclosure requirements, creators need systematic tracking of AI tools used, prompts, human contributions, and commercial rights per asset. No consumer tool currently makes C2PA Content Credentials or DDEX metadata accessible to independent creators.
+
+**Public portal with creator identity.** AI creators need a branded home that isn't a generic Linktree or an anonymous platform profile — somewhere that showcases their work across modalities (music, video, visual), communicates their creative process and taste, and drives direct fan relationships. The current options force a choice between a storefront (Stan Store), a link page (Linktree), or a website builder (Squarespace) — none designed for AI-native multi-format creators.
+
+**Community and discovery.** The fragmentation across Reddit, Discord, and hostile mainstream platforms means AI creators lack a discovery layer that celebrates their work. Features like public galleries, curated collections, collaborative playlists, and transparent prompt/process sharing (following PixAI's model) would fill a void no current platform addresses comprehensively.
+
+**Cross-format workflow.** AI creators increasingly work across music, video, and images — combining Suno tracks with AI-generated visuals for music videos, pairing video clips with AI soundtracks. No tool manages this cross-format workflow in a single workspace, despite the natural convergence of these modalities in AI creation. The creator who generates a song in Suno, creates a music video with Kling, designs cover art with Midjourney, and distributes everywhere currently uses seven different tools to accomplish what should be one coherent workflow.

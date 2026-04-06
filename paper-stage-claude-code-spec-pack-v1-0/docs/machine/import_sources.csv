@@ -1,0 +1,5 @@
+"source","v1_status","auth_mode","catalog_support","notes"
+"youtube","must_have","oauth/api-key mix","high","best first official catalog path"
+"manual_links","must_have","none","medium","critical fallback"
+"tiktok","staged","oauth approval","medium","approval and scopes required"
+"instagram","staged","oauth/app review","medium","pro-account and embed constraints"

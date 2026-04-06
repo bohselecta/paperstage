@@ -1,0 +1,9 @@
+docs/
+brand/
+scripts/
+.claude/
+apps/worker/
+apps/home-node/
+supabase/
+*.md
+!README.md
