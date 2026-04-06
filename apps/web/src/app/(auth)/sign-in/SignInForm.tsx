@@ -3,6 +3,7 @@
 import { useActionState } from "react";
 import Link from "next/link";
 import { signIn } from "../actions/auth";
+import { Loader2 } from "lucide-react";
 
 export default function SignInForm() {
   const [state, formAction, isPending] = useActionState(
@@ -37,9 +38,14 @@ export default function SignInForm() {
       </div>
 
       <div>
-        <label htmlFor="password" className="block text-sm font-medium text-[#2b221d]">
-          Password
-        </label>
+        <div className="flex items-center justify-between">
+          <label htmlFor="password" className="block text-sm font-medium text-[#2b221d]">
+            Password
+          </label>
+          <button type="button" className="text-xs text-[#6d6157] hover:text-[#2b221d]">
+            Forgot password?
+          </button>
+        </div>
         <input
           id="password"
           name="password"
@@ -54,8 +60,9 @@ export default function SignInForm() {
       <button
         type="submit"
         disabled={isPending}
-        className="w-full rounded-full bg-[#ff8fc7] px-5 py-3.5 text-sm font-medium text-[#2a231e] shadow-sm transition hover:translate-y-[-1px] disabled:opacity-60"
+        className="flex w-full items-center justify-center gap-2 rounded-full bg-[#ff8fc7] px-5 py-3.5 text-sm font-medium text-[#2a231e] shadow-sm transition hover:translate-y-[-1px] disabled:opacity-60 disabled:hover:translate-y-0"
       >
+        {isPending && <Loader2 className="h-4 w-4 animate-spin" />}
         {isPending ? "Signing in…" : "Sign in"}
       </button>
 
